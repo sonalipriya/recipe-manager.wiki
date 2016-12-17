@@ -1,23 +1,33 @@
-## API requests and responses
+# API requests and responses
 
-### Registration
+## Registration
 
-#### Request:
+### Request
 
-    http://serverdomain/foldername/api/?action=registration&user_email=some@email.com&user_name=username&user_pass=someDecentPassword
+#### Endpoint:
+```
+POST /api/?action=registration
+```
 
-#### Response:
+#### Fields:
 
-  Success:
+| Field | Desc | Possible Values |
+|:---:|:---:|:---:|
+| user_email | Self Explanatory | A valid email address string |
+| user_name | Self Explanatory | A valid string, lowercase, min 4, max 12 |
+
+### Response
+
+#### Success Cases:
 
     {
     "status": "Success"
     }
 
 
-  Failure:
+#### Failure Cases:
   
-Email exists:
+__Case 1__ - Email exists:
 
     {
      "error": {
@@ -26,7 +36,7 @@ Email exists:
       }
     }
 
-Username exists:
+__Case 2__ - Username exists:
 
     {
     "error": {
