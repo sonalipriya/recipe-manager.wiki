@@ -50,6 +50,6 @@ Query fail:
     "status": "Failed",
     "error": {
     "err_code": 2,
-    "err_desc": "Please enter the details."
+    "err_desc": "Query failed. Server error."
        }
     }
